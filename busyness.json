@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-06T16:24+09:00",
-  "start": "2026-12-06",
+  "generated_at": "2026-12-07T07:05+09:00",
+  "start": "2026-12-07",
   "horizon_days": 30,
   "work_hours": "10:00-22:00",
   "break_minutes": 60,
   "capacity_minutes": 660,
-  "task_count": 97,
+  "task_count": 95,
   "unweighted_count": 0,
   "deadline_task_count": 17,
-  "flexible_task_count": 80,
+  "flexible_task_count": 78,
   "calendar_error": null,
   "todoist_error": null,
   "allday_bound_days": [
@@ -27,18 +27,18 @@
   "totals": [
     {
       "label": "1日",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
+      "start": "2026-12-07",
+      "end": "2026-12-07",
       "days": 1,
-      "urgent_minutes": 660,
+      "urgent_minutes": 390,
       "normal_minutes": 0,
-      "meeting_minutes": 0,
+      "meeting_minutes": 270,
       "free_minutes": 0
     },
     {
       "label": "1週",
-      "start": "2026-12-06",
-      "end": "2026-12-12",
+      "start": "2026-12-07",
+      "end": "2026-12-13",
       "days": 7,
       "urgent_minutes": 1950,
       "normal_minutes": 0,
@@ -47,39 +47,26 @@
     },
     {
       "label": "2週",
-      "start": "2026-12-06",
-      "end": "2026-12-19",
+      "start": "2026-12-07",
+      "end": "2026-12-20",
       "days": 14,
-      "urgent_minutes": 2922,
-      "normal_minutes": 78,
-      "meeting_minutes": 6240,
+      "urgent_minutes": 2880,
+      "normal_minutes": 0,
+      "meeting_minutes": 6360,
       "free_minutes": 0
     },
     {
       "label": "1月",
-      "start": "2026-12-06",
-      "end": "2027-01-04",
+      "start": "2026-12-07",
+      "end": "2027-01-05",
       "days": 30,
-      "urgent_minutes": 3855,
-      "normal_minutes": 7170,
-      "meeting_minutes": 8385,
-      "free_minutes": 390
+      "urgent_minutes": 3844,
+      "normal_minutes": 6716,
+      "meeting_minutes": 8565,
+      "free_minutes": 675
     }
   ],
   "days": [
-    {
-      "date": "2026-12-06",
-      "weekday": 6,
-      "capacity_minutes": 660,
-      "meeting_minutes": 0,
-      "task_minutes": 660,
-      "urgent_minutes": 660,
-      "normal_minutes": 0,
-      "free_minutes": 0,
-      "free_ratio": 0.0,
-      "overflow_minutes": 0,
-      "carried_in_minutes": 0
-    },
     {
       "date": "2026-12-07",
       "weekday": 0,
@@ -91,7 +78,7 @@
       "free_minutes": 0,
       "free_ratio": 0.0,
       "overflow_minutes": 0,
-      "carried_in_minutes": 480
+      "carried_in_minutes": 0
     },
     {
       "date": "2026-12-08",
@@ -104,7 +91,7 @@
       "free_minutes": 0,
       "free_ratio": 0.0,
       "overflow_minutes": 0,
-      "carried_in_minutes": 480
+      "carried_in_minutes": 750
     },
     {
       "date": "2026-12-09",
@@ -117,7 +104,7 @@
       "free_minutes": 0,
       "free_ratio": 0.0,
       "overflow_minutes": 0,
-      "carried_in_minutes": 480
+      "carried_in_minutes": 870
     },
     {
       "date": "2026-12-10",
@@ -130,7 +117,7 @@
       "free_minutes": 0,
       "free_ratio": 0.0,
       "overflow_minutes": 0,
-      "carried_in_minutes": 480
+      "carried_in_minutes": 990
     },
     {
       "date": "2026-12-11",
@@ -143,7 +130,7 @@
       "free_minutes": 0,
       "free_ratio": 0.0,
       "overflow_minutes": 0,
-      "carried_in_minutes": 480
+      "carried_in_minutes": 1065
     },
     {
       "date": "2026-12-12",
@@ -156,7 +143,7 @@
       "free_minutes": 0,
       "free_ratio": 0.0,
       "overflow_minutes": 0,
-      "carried_in_minutes": 480
+      "carried_in_minutes": 1065
     },
     {
       "date": "2026-12-13",
@@ -164,12 +151,12 @@
       "capacity_minutes": 660,
       "meeting_minutes": 0,
       "task_minutes": 660,
-      "urgent_minutes": 585,
-      "normal_minutes": 75,
+      "urgent_minutes": 660,
+      "normal_minutes": 0,
       "free_minutes": 0,
       "free_ratio": 0.0,
       "overflow_minutes": 0,
-      "carried_in_minutes": 430
+      "carried_in_minutes": 1065
     },
     {
       "date": "2026-12-14",
@@ -182,7 +169,7 @@
       "free_minutes": 0,
       "free_ratio": 0.0,
       "overflow_minutes": 0,
-      "carried_in_minutes": 364
+      "carried_in_minutes": 1016
     },
     {
       "date": "2026-12-15",
@@ -195,7 +182,7 @@
       "free_minutes": 0,
       "free_ratio": 0.0,
       "overflow_minutes": 0,
-      "carried_in_minutes": 364
+      "carried_in_minutes": 1016
     },
     {
       "date": "2026-12-16",
@@ -208,7 +195,7 @@
       "free_minutes": 0,
       "free_ratio": 0.0,
       "overflow_minutes": 0,
-      "carried_in_minutes": 364
+      "carried_in_minutes": 1016
     },
     {
       "date": "2026-12-17",
@@ -221,7 +208,7 @@
       "free_minutes": 0,
       "free_ratio": 0.0,
       "overflow_minutes": 0,
-      "carried_in_minutes": 364
+      "carried_in_minutes": 1016
     },
     {
       "date": "2026-12-18",
@@ -234,7 +221,7 @@
       "free_minutes": 0,
       "free_ratio": 0.0,
       "overflow_minutes": 0,
-      "carried_in_minutes": 364
+      "carried_in_minutes": 1016
     },
     {
       "date": "2026-12-19",
@@ -242,12 +229,12 @@
       "capacity_minutes": 660,
       "meeting_minutes": 270,
       "task_minutes": 390,
-      "urgent_minutes": 387,
-      "normal_minutes": 3,
+      "urgent_minutes": 390,
+      "normal_minutes": 0,
       "free_minutes": 0,
       "free_ratio": 0.0,
       "overflow_minutes": 0,
-      "carried_in_minutes": 364
+      "carried_in_minutes": 1016
     },
     {
       "date": "2026-12-20",
@@ -255,12 +242,12 @@
       "capacity_minutes": 660,
       "meeting_minutes": 120,
       "task_minutes": 540,
-      "urgent_minutes": 408,
-      "normal_minutes": 132,
+      "urgent_minutes": 540,
+      "normal_minutes": 0,
       "free_minutes": 0,
       "free_ratio": 0.0,
       "overflow_minutes": 0,
-      "carried_in_minutes": 362
+      "carried_in_minutes": 1016
     },
     {
       "date": "2026-12-21",
@@ -268,12 +255,12 @@
       "capacity_minutes": 660,
       "meeting_minutes": 285,
       "task_minutes": 375,
-      "urgent_minutes": 307,
-      "normal_minutes": 68,
+      "urgent_minutes": 375,
+      "normal_minutes": 0,
       "free_minutes": 0,
       "free_ratio": 0.0,
       "overflow_minutes": 0,
-      "carried_in_minutes": 230
+      "carried_in_minutes": 893
     },
     {
       "date": "2026-12-22",
@@ -281,12 +268,12 @@
       "capacity_minutes": 660,
       "meeting_minutes": 180,
       "task_minutes": 480,
-      "urgent_minutes": 218,
-      "normal_minutes": 262,
+      "urgent_minutes": 480,
+      "normal_minutes": 0,
       "free_minutes": 0,
       "free_ratio": 0.0,
       "overflow_minutes": 0,
-      "carried_in_minutes": 162
+      "carried_in_minutes": 761
     },
     {
       "date": "2026-12-23",
@@ -294,49 +281,49 @@
       "capacity_minutes": 660,
       "meeting_minutes": 600,
       "task_minutes": 60,
-      "urgent_minutes": 0,
-      "normal_minutes": 60,
+      "urgent_minutes": 60,
+      "normal_minutes": 0,
       "free_minutes": 0,
       "free_ratio": 0.0,
       "overflow_minutes": 0,
-      "carried_in_minutes": 0
+      "carried_in_minutes": 621
     },
     {
       "date": "2026-12-24",
       "weekday": 3,
       "capacity_minutes": 660,
       "meeting_minutes": 120,
-      "task_minutes": 530,
-      "urgent_minutes": 0,
-      "normal_minutes": 530,
-      "free_minutes": 10,
-      "free_ratio": 0.016,
+      "task_minutes": 540,
+      "urgent_minutes": 50,
+      "normal_minutes": 490,
+      "free_minutes": 0,
+      "free_ratio": 0.0,
       "overflow_minutes": 0,
-      "carried_in_minutes": 0
+      "carried_in_minutes": 561
     },
     {
       "date": "2026-12-25",
       "weekday": 4,
       "capacity_minutes": 660,
       "meeting_minutes": 150,
-      "task_minutes": 502,
+      "task_minutes": 500,
       "urgent_minutes": 0,
-      "normal_minutes": 502,
-      "free_minutes": 8,
-      "free_ratio": 0.012,
+      "normal_minutes": 500,
+      "free_minutes": 10,
+      "free_ratio": 0.016,
       "overflow_minutes": 0,
-      "carried_in_minutes": 0
+      "carried_in_minutes": 60
     },
     {
       "date": "2026-12-26",
       "weekday": 5,
       "capacity_minutes": 660,
       "meeting_minutes": 0,
-      "task_minutes": 658,
+      "task_minutes": 652,
       "urgent_minutes": 0,
-      "normal_minutes": 658,
-      "free_minutes": 2,
-      "free_ratio": 0.002,
+      "normal_minutes": 652,
+      "free_minutes": 8,
+      "free_ratio": 0.013,
       "overflow_minutes": 0,
       "carried_in_minutes": 0
     },
@@ -345,11 +332,11 @@
       "weekday": 6,
       "capacity_minutes": 660,
       "meeting_minutes": 60,
-      "task_minutes": 590,
+      "task_minutes": 584,
       "urgent_minutes": 0,
-      "normal_minutes": 590,
-      "free_minutes": 10,
-      "free_ratio": 0.015,
+      "normal_minutes": 584,
+      "free_minutes": 16,
+      "free_ratio": 0.025,
       "overflow_minutes": 0,
       "carried_in_minutes": 0
     },
@@ -358,11 +345,11 @@
       "weekday": 0,
       "capacity_minutes": 660,
       "meeting_minutes": 60,
-      "task_minutes": 582,
+      "task_minutes": 560,
       "urgent_minutes": 0,
-      "normal_minutes": 582,
-      "free_minutes": 18,
-      "free_ratio": 0.027,
+      "normal_minutes": 560,
+      "free_minutes": 40,
+      "free_ratio": 0.06,
       "overflow_minutes": 0,
       "carried_in_minutes": 0
     },
@@ -371,11 +358,11 @@
       "weekday": 1,
       "capacity_minutes": 660,
       "meeting_minutes": 180,
-      "task_minutes": 454,
+      "task_minutes": 432,
       "urgent_minutes": 0,
-      "normal_minutes": 454,
-      "free_minutes": 26,
-      "free_ratio": 0.04,
+      "normal_minutes": 432,
+      "free_minutes": 48,
+      "free_ratio": 0.073,
       "overflow_minutes": 0,
       "carried_in_minutes": 0
     },
@@ -384,11 +371,11 @@
       "weekday": 2,
       "capacity_minutes": 660,
       "meeting_minutes": 240,
-      "task_minutes": 386,
+      "task_minutes": 364,
       "urgent_minutes": 0,
-      "normal_minutes": 386,
-      "free_minutes": 34,
-      "free_ratio": 0.052,
+      "normal_minutes": 364,
+      "free_minutes": 56,
+      "free_ratio": 0.085,
       "overflow_minutes": 0,
       "carried_in_minutes": 0
     },
@@ -397,11 +384,11 @@
       "weekday": 3,
       "capacity_minutes": 660,
       "meeting_minutes": 0,
-      "task_minutes": 617,
+      "task_minutes": 610,
       "urgent_minutes": 0,
-      "normal_minutes": 617,
-      "free_minutes": 43,
-      "free_ratio": 0.065,
+      "normal_minutes": 610,
+      "free_minutes": 50,
+      "free_ratio": 0.075,
       "overflow_minutes": 0,
       "carried_in_minutes": 0
     },
@@ -410,11 +397,11 @@
       "weekday": 4,
       "capacity_minutes": 660,
       "meeting_minutes": 150,
-      "task_minutes": 459,
+      "task_minutes": 437,
       "urgent_minutes": 0,
-      "normal_minutes": 459,
-      "free_minutes": 51,
-      "free_ratio": 0.077,
+      "normal_minutes": 437,
+      "free_minutes": 73,
+      "free_ratio": 0.11,
       "overflow_minutes": 0,
       "carried_in_minutes": 0
     },
@@ -423,11 +410,11 @@
       "weekday": 5,
       "capacity_minutes": 660,
       "meeting_minutes": 0,
-      "task_minutes": 601,
+      "task_minutes": 579,
       "urgent_minutes": 0,
-      "normal_minutes": 601,
-      "free_minutes": 59,
-      "free_ratio": 0.09,
+      "normal_minutes": 579,
+      "free_minutes": 81,
+      "free_ratio": 0.123,
       "overflow_minutes": 0,
       "carried_in_minutes": 0
     },
@@ -436,11 +423,11 @@
       "weekday": 6,
       "capacity_minutes": 660,
       "meeting_minutes": 0,
-      "task_minutes": 592,
+      "task_minutes": 571,
       "urgent_minutes": 0,
-      "normal_minutes": 592,
-      "free_minutes": 68,
-      "free_ratio": 0.102,
+      "normal_minutes": 571,
+      "free_minutes": 89,
+      "free_ratio": 0.135,
       "overflow_minutes": 0,
       "carried_in_minutes": 0
     },
@@ -449,11 +436,24 @@
       "weekday": 0,
       "capacity_minutes": 660,
       "meeting_minutes": 0,
-      "task_minutes": 599,
+      "task_minutes": 562,
       "urgent_minutes": 0,
-      "normal_minutes": 599,
-      "free_minutes": 61,
-      "free_ratio": 0.092,
+      "normal_minutes": 562,
+      "free_minutes": 98,
+      "free_ratio": 0.148,
+      "overflow_minutes": 0,
+      "carried_in_minutes": 0
+    },
+    {
+      "date": "2027-01-05",
+      "weekday": 1,
+      "capacity_minutes": 660,
+      "meeting_minutes": 180,
+      "task_minutes": 374,
+      "urgent_minutes": 0,
+      "normal_minutes": 374,
+      "free_minutes": 106,
+      "free_ratio": 0.16,
       "overflow_minutes": 0,
       "carried_in_minutes": 0
     }
