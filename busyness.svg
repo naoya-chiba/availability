@@ -34,7 +34,7 @@
 </style>
 <rect class="surface" x="0" y="0" width="1228" height="728" rx="12" />
 <text class="text-1" x="24" y="38" font-size="20" font-weight="700">忙しさ目安</text>
-<text class="text-2" x="24" y="62" font-size="13">12/24 〜 1/22（30 日間）・ 想定稼働時間: 10:00-23:00 ・ 更新 2026-12-24 07:05</text>
+<text class="text-2" x="24" y="62" font-size="13">12/24 〜 1/22（30 日間）・ 想定稼働時間: 10:00-23:00 ・ 更新 2026-12-24 10:53</text>
 <rect class="tasks" x="801" y="28" width="12" height="12" rx="3" />
 <text class="text-2" x="817" y="38" font-size="12">急ぎのタスク</text>
 <rect class="flex" x="915" y="28" width="12" height="12" rx="3" />
@@ -64,17 +64,17 @@
 <text class="text-2" x="544" y="186" font-size="12">急ぎ 8.5h ・ 通常 0h</text>
 <text class="text-2" x="544" y="206" font-size="12">MTG等 3.5h</text>
 </g>
-<g><title>12/25(金) 空き 0% / 急ぎ 12h / 通常 0h / MTG等 0h</title>
+<g><title>12/25(金) 空き 0% / 急ぎ 0h / 通常 0h / MTG等 12h</title>
 <rect class="cell" stroke-width="1" x="704.5" y="114.5" width="159" height="109" rx="8" />
 <text class="text-1" x="714" y="136" font-size="13">12/25 (金)</text>
 <text class="text-1" x="854" y="136" text-anchor="end" font-size="13" font-weight="700">空き 0%</text>
 <clipPath id="c1"><rect x="714.0" y="148" width="140" height="14" rx="4" /></clipPath>
 <g clip-path="url(#c1)">
 <rect class="free" x="714.0" y="148" width="140" height="14" />
-<rect class="tasks" x="714.0" y="148" width="140.0" height="14" />
+<rect class="meetings" x="714.0" y="148" width="140.0" height="14" />
 </g>
-<text class="text-2" x="714" y="186" font-size="12">急ぎ 12h ・ 通常 0h</text>
-<text class="text-2" x="714" y="206" font-size="12">MTG等 0h</text>
+<text class="text-2" x="714" y="186" font-size="12">急ぎ 0h ・ 通常 0h</text>
+<text class="text-2" x="714" y="206" font-size="12">MTG等 12h</text>
 </g>
 <g><title>12/26(土) 空き 0% / 急ぎ 12h / 通常 0h / MTG等 0h</title>
 <rect class="cell" stroke-width="1" x="874.5" y="114.5" width="159" height="109" rx="8" />
@@ -102,7 +102,7 @@
 <text class="text-2" x="1054" y="186" font-size="12">急ぎ 11h ・ 通常 0h</text>
 <text class="text-2" x="1054" y="206" font-size="12">MTG等 1h</text>
 </g>
-<g><title>12/28(月) 空き 0% / 急ぎ 1h / 通常 9h / MTG等 2h</title>
+<g><title>12/28(月) 空き 0% / 急ぎ 10h / 通常 0h / MTG等 2h</title>
 <rect class="cell" stroke-width="1" x="24.5" y="234.5" width="159" height="109" rx="8" />
 <text class="text-1" x="34" y="256" font-size="13">12/28 (月)</text>
 <text class="text-1" x="174" y="256" text-anchor="end" font-size="13" font-weight="700">空き 0%</text>
@@ -111,14 +111,12 @@
 <rect class="free" x="34.0" y="268" width="140" height="14" />
 <rect class="meetings" x="34.0" y="268" width="23.3" height="14" />
 <line class="gap" stroke-width="2" x1="57.3" y1="268" x2="57.3" y2="282" />
-<rect class="tasks" x="57.3" y="268" width="8.8" height="14" />
-<line class="gap" stroke-width="2" x1="66.1" y1="268" x2="66.1" y2="282" />
-<rect class="flex" x="66.1" y="268" width="107.9" height="14" />
+<rect class="tasks" x="57.3" y="268" width="116.7" height="14" />
 </g>
-<text class="text-2" x="34" y="306" font-size="12">急ぎ 1h ・ 通常 9h</text>
+<text class="text-2" x="34" y="306" font-size="12">急ぎ 10h ・ 通常 0h</text>
 <text class="text-2" x="34" y="326" font-size="12">MTG等 2h</text>
 </g>
-<g><title>12/29(火) 空き 0% / 急ぎ 0h / 通常 9h / MTG等 3h</title>
+<g><title>12/29(火) 空き 0% / 急ぎ 3h / 通常 6h / MTG等 3h</title>
 <rect class="cell" stroke-width="1" x="194.5" y="234.5" width="159" height="109" rx="8" />
 <text class="text-1" x="204" y="256" font-size="13">12/29 (火)</text>
 <text class="text-1" x="344" y="256" text-anchor="end" font-size="13" font-weight="700">空き 0%</text>
@@ -127,134 +125,135 @@
 <rect class="free" x="204.0" y="268" width="140" height="14" />
 <rect class="meetings" x="204.0" y="268" width="35.0" height="14" />
 <line class="gap" stroke-width="2" x1="239.0" y1="268" x2="239.0" y2="282" />
-<rect class="flex" x="239.0" y="268" width="105.0" height="14" />
+<rect class="tasks" x="239.0" y="268" width="32.1" height="14" />
+<line class="gap" stroke-width="2" x1="271.1" y1="268" x2="271.1" y2="282" />
+<rect class="flex" x="271.1" y="268" width="72.9" height="14" />
 </g>
-<text class="text-2" x="204" y="306" font-size="12">急ぎ 0h ・ 通常 9h</text>
+<text class="text-2" x="204" y="306" font-size="12">急ぎ 3h ・ 通常 6h</text>
 <text class="text-2" x="204" y="326" font-size="12">MTG等 3h</text>
 </g>
-<g><title>12/30(水) 空き 8% / 急ぎ 0h / 通常 9h / MTG等 2h</title>
+<g><title>12/30(水) 空き 0% / 急ぎ 0h / 通常 10h / MTG等 2h</title>
 <rect class="cell" stroke-width="1" x="364.5" y="234.5" width="159" height="109" rx="8" />
 <text class="text-1" x="374" y="256" font-size="13">12/30 (水)</text>
-<text class="text-1" x="514" y="256" text-anchor="end" font-size="13" font-weight="700">空き 8%</text>
+<text class="text-1" x="514" y="256" text-anchor="end" font-size="13" font-weight="700">空き 0%</text>
 <clipPath id="c6"><rect x="374.0" y="268" width="140" height="14" rx="4" /></clipPath>
 <g clip-path="url(#c6)">
 <rect class="free" x="374.0" y="268" width="140" height="14" />
 <rect class="meetings" x="374.0" y="268" width="23.3" height="14" />
 <line class="gap" stroke-width="2" x1="397.3" y1="268" x2="397.3" y2="282" />
-<rect class="flex" x="397.3" y="268" width="106.2" height="14" />
-<line class="gap" stroke-width="2" x1="503.5" y1="268" x2="503.5" y2="282" />
+<rect class="flex" x="397.3" y="268" width="116.7" height="14" />
 </g>
-<text class="text-2" x="374" y="306" font-size="12">急ぎ 0h ・ 通常 9h</text>
+<text class="text-2" x="374" y="306" font-size="12">急ぎ 0h ・ 通常 10h</text>
 <text class="text-2" x="374" y="326" font-size="12">MTG等 2h</text>
 </g>
-<g><title>12/31(木) 空き 10% / 急ぎ 0h / 通常 11h / MTG等 0h</title>
+<g><title>12/31(木) 空き 6% / 急ぎ 0h / 通常 11h / MTG等 0h</title>
 <rect class="cell" stroke-width="1" x="534.5" y="234.5" width="159" height="109" rx="8" />
 <text class="text-1" x="544" y="256" font-size="13">12/31 (木)</text>
-<text class="text-1" x="684" y="256" text-anchor="end" font-size="13" font-weight="700">空き 10%</text>
+<text class="text-1" x="684" y="256" text-anchor="end" font-size="13" font-weight="700">空き 6%</text>
 <clipPath id="c7"><rect x="544.0" y="268" width="140" height="14" rx="4" /></clipPath>
 <g clip-path="url(#c7)">
 <rect class="free" x="544.0" y="268" width="140" height="14" />
-<rect class="flex" x="544.0" y="268" width="126.0" height="14" />
-<line class="gap" stroke-width="2" x1="670.0" y1="268" x2="670.0" y2="282" />
+<rect class="flex" x="544.0" y="268" width="131.2" height="14" />
+<line class="gap" stroke-width="2" x1="675.2" y1="268" x2="675.2" y2="282" />
 </g>
 <text class="text-2" x="544" y="306" font-size="12">急ぎ 0h ・ 通常 11h</text>
 <text class="text-2" x="544" y="326" font-size="12">MTG等 0h</text>
 </g>
-<g><title>1/1(金) 空き 11% / 急ぎ 0h / 通常 10.5h / MTG等 0h</title>
+<g><title>1/1(金) 空き 7% / 急ぎ 0h / 通常 11h / MTG等 0h</title>
 <rect class="cell" stroke-width="1" x="704.5" y="234.5" width="159" height="109" rx="8" />
 <text class="text-1" x="714" y="256" font-size="13">1/1 (金)</text>
-<text class="text-1" x="854" y="256" text-anchor="end" font-size="13" font-weight="700">空き 11%</text>
+<text class="text-1" x="854" y="256" text-anchor="end" font-size="13" font-weight="700">空き 7%</text>
 <clipPath id="c8"><rect x="714.0" y="268" width="140" height="14" rx="4" /></clipPath>
 <g clip-path="url(#c8)">
 <rect class="free" x="714.0" y="268" width="140" height="14" />
-<rect class="flex" x="714.0" y="268" width="124.0" height="14" />
-<line class="gap" stroke-width="2" x1="838.0" y1="268" x2="838.0" y2="282" />
+<rect class="flex" x="714.0" y="268" width="129.8" height="14" />
+<line class="gap" stroke-width="2" x1="843.8" y1="268" x2="843.8" y2="282" />
 </g>
-<text class="text-2" x="714" y="306" font-size="12">急ぎ 0h ・ 通常 10.5h</text>
+<text class="text-2" x="714" y="306" font-size="12">急ぎ 0h ・ 通常 11h</text>
 <text class="text-2" x="714" y="326" font-size="12">MTG等 0h</text>
 </g>
-<g><title>1/2(土) 空き 13% / 急ぎ 0h / 通常 10.5h / MTG等 0h</title>
+<g><title>1/2(土) 空き 9% / 急ぎ 0h / 通常 11h / MTG等 0h</title>
 <rect class="cell" stroke-width="1" x="874.5" y="234.5" width="159" height="109" rx="8" />
 <text class="text-1" x="884" y="256" font-size="13">1/2 (土)</text>
-<text class="text-1" x="1024" y="256" text-anchor="end" font-size="13" font-weight="700">空き 13%</text>
+<text class="text-1" x="1024" y="256" text-anchor="end" font-size="13" font-weight="700">空き 9%</text>
 <clipPath id="c9"><rect x="884.0" y="268" width="140" height="14" rx="4" /></clipPath>
 <g clip-path="url(#c9)">
 <rect class="free" x="884.0" y="268" width="140" height="14" />
-<rect class="flex" x="884.0" y="268" width="122.0" height="14" />
-<line class="gap" stroke-width="2" x1="1006.0" y1="268" x2="1006.0" y2="282" />
+<rect class="flex" x="884.0" y="268" width="127.8" height="14" />
+<line class="gap" stroke-width="2" x1="1011.8" y1="268" x2="1011.8" y2="282" />
 </g>
-<text class="text-2" x="884" y="306" font-size="12">急ぎ 0h ・ 通常 10.5h</text>
+<text class="text-2" x="884" y="306" font-size="12">急ぎ 0h ・ 通常 11h</text>
 <text class="text-2" x="884" y="326" font-size="12">MTG等 0h</text>
 </g>
-<g><title>1/3(日) 空き 14% / 急ぎ 0h / 通常 10.5h / MTG等 0h</title>
+<g><title>1/3(日) 空き 10% / 急ぎ 0h / 通常 11h / MTG等 0h</title>
 <rect class="cell" stroke-width="1" x="1044.5" y="234.5" width="159" height="109" rx="8" />
 <text class="text-1" x="1054" y="256" font-size="13">1/3 (日)</text>
-<text class="text-1" x="1194" y="256" text-anchor="end" font-size="13" font-weight="700">空き 14%</text>
+<text class="text-1" x="1194" y="256" text-anchor="end" font-size="13" font-weight="700">空き 10%</text>
 <clipPath id="c10"><rect x="1054.0" y="268" width="140" height="14" rx="4" /></clipPath>
 <g clip-path="url(#c10)">
 <rect class="free" x="1054.0" y="268" width="140" height="14" />
-<rect class="flex" x="1054.0" y="268" width="120.0" height="14" />
-<line class="gap" stroke-width="2" x1="1174.0" y1="268" x2="1174.0" y2="282" />
+<rect class="flex" x="1054.0" y="268" width="125.8" height="14" />
+<line class="gap" stroke-width="2" x1="1179.8" y1="268" x2="1179.8" y2="282" />
 </g>
-<text class="text-2" x="1054" y="306" font-size="12">急ぎ 0h ・ 通常 10.5h</text>
+<text class="text-2" x="1054" y="306" font-size="12">急ぎ 0h ・ 通常 11h</text>
 <text class="text-2" x="1054" y="326" font-size="12">MTG等 0h</text>
 </g>
-<g><title>1/4(月) 空き 16% / 急ぎ 0h / 通常 10h / MTG等 0h</title>
+<g><title>1/4(月) 空き 12% / 急ぎ 0h / 通常 10.5h / MTG等 0h</title>
 <rect class="cell" stroke-width="1" x="24.5" y="354.5" width="159" height="109" rx="8" />
 <text class="text-1" x="34" y="376" font-size="13">1/4 (月)</text>
-<text class="text-1" x="174" y="376" text-anchor="end" font-size="13" font-weight="700">空き 16%</text>
+<text class="text-1" x="174" y="376" text-anchor="end" font-size="13" font-weight="700">空き 12%</text>
 <clipPath id="c11"><rect x="34.0" y="388" width="140" height="14" rx="4" /></clipPath>
 <g clip-path="url(#c11)">
 <rect class="free" x="34.0" y="388" width="140" height="14" />
-<rect class="flex" x="34.0" y="388" width="118.0" height="14" />
-<line class="gap" stroke-width="2" x1="152.0" y1="388" x2="152.0" y2="402" />
+<rect class="flex" x="34.0" y="388" width="123.8" height="14" />
+<line class="gap" stroke-width="2" x1="157.8" y1="388" x2="157.8" y2="402" />
 </g>
-<text class="text-2" x="34" y="426" font-size="12">急ぎ 0h ・ 通常 10h</text>
+<text class="text-2" x="34" y="426" font-size="12">急ぎ 0h ・ 通常 10.5h</text>
 <text class="text-2" x="34" y="446" font-size="12">MTG等 0h</text>
 </g>
-<g><title>1/5(火) 空き 17% / 急ぎ 0h / 通常 7h / MTG等 3h</title>
+<g><title>1/5(火) 空き 13% / 急ぎ 0h / 通常 7.5h / MTG等 3h</title>
 <rect class="cell" stroke-width="1" x="194.5" y="354.5" width="159" height="109" rx="8" />
 <text class="text-1" x="204" y="376" font-size="13">1/5 (火)</text>
-<text class="text-1" x="344" y="376" text-anchor="end" font-size="13" font-weight="700">空き 17%</text>
+<text class="text-1" x="344" y="376" text-anchor="end" font-size="13" font-weight="700">空き 13%</text>
 <clipPath id="c12"><rect x="204.0" y="388" width="140" height="14" rx="4" /></clipPath>
 <g clip-path="url(#c12)">
 <rect class="free" x="204.0" y="388" width="140" height="14" />
 <rect class="meetings" x="204.0" y="388" width="35.0" height="14" />
 <line class="gap" stroke-width="2" x1="239.0" y1="388" x2="239.0" y2="402" />
-<rect class="flex" x="239.0" y="388" width="81.0" height="14" />
-<line class="gap" stroke-width="2" x1="320.0" y1="388" x2="320.0" y2="402" />
+<rect class="flex" x="239.0" y="388" width="86.8" height="14" />
+<line class="gap" stroke-width="2" x1="325.8" y1="388" x2="325.8" y2="402" />
 </g>
-<text class="text-2" x="204" y="426" font-size="12">急ぎ 0h ・ 通常 7h</text>
+<text class="text-2" x="204" y="426" font-size="12">急ぎ 0h ・ 通常 7.5h</text>
 <text class="text-2" x="204" y="446" font-size="12">MTG等 3h</text>
 </g>
-<g><title>1/6(水) 空き 19% / 急ぎ 0h / 通常 4h / MTG等 6h</title>
+<g><title>1/6(水) 空き 14% / 急ぎ 0h / 通常 4.5h / MTG等 6h</title>
 <rect class="cell" stroke-width="1" x="364.5" y="354.5" width="159" height="109" rx="8" />
 <text class="text-1" x="374" y="376" font-size="13">1/6 (水)</text>
-<text class="text-1" x="514" y="376" text-anchor="end" font-size="13" font-weight="700">空き 19%</text>
+<text class="text-1" x="514" y="376" text-anchor="end" font-size="13" font-weight="700">空き 14%</text>
 <clipPath id="c13"><rect x="374.0" y="388" width="140" height="14" rx="4" /></clipPath>
 <g clip-path="url(#c13)">
 <rect class="free" x="374.0" y="388" width="140" height="14" />
 <rect class="meetings" x="374.0" y="388" width="70.0" height="14" />
 <line class="gap" stroke-width="2" x1="444.0" y1="388" x2="444.0" y2="402" />
-<rect class="flex" x="444.0" y="388" width="44.0" height="14" />
-<line class="gap" stroke-width="2" x1="488.0" y1="388" x2="488.0" y2="402" />
+<rect class="flex" x="444.0" y="388" width="49.8" height="14" />
+<line class="gap" stroke-width="2" x1="493.8" y1="388" x2="493.8" y2="402" />
 </g>
-<text class="text-2" x="374" y="426" font-size="12">急ぎ 0h ・ 通常 4h</text>
+<text class="text-2" x="374" y="426" font-size="12">急ぎ 0h ・ 通常 4.5h</text>
 <text class="text-2" x="374" y="446" font-size="12">MTG等 6h</text>
 </g>
-<g><title>1/7(木) 空き 20% / 急ぎ 0h / 通常 6h / MTG等 3.5h</title>
+<g><title>1/7(木) 空き 16% / 急ぎ 0h / 通常 6.5h / MTG等 3.5h</title>
 <rect class="cell" stroke-width="1" x="534.5" y="354.5" width="159" height="109" rx="8" />
 <text class="text-1" x="544" y="376" font-size="13">1/7 (木)</text>
-<text class="text-1" x="684" y="376" text-anchor="end" font-size="13" font-weight="700">空き 20%</text>
+<text class="text-1" x="684" y="376" text-anchor="end" font-size="13" font-weight="700">空き 16%</text>
 <clipPath id="c14"><rect x="544.0" y="388" width="140" height="14" rx="4" /></clipPath>
 <g clip-path="url(#c14)">
 <rect class="free" x="544.0" y="388" width="140" height="14" />
 <rect class="meetings" x="544.0" y="388" width="40.8" height="14" />
 <line class="gap" stroke-width="2" x1="584.8" y1="388" x2="584.8" y2="402" />
-<rect class="flex" x="584.8" y="388" width="71.2" height="14" />
-<line class="gap" stroke-width="2" x1="656.0" y1="388" x2="656.0" y2="402" />
+<rect class="flex" x="584.8" y="388" width="77.0" height="14" />
+<line class="gap" stroke-width="2" x1="661.8" y1="388" x2="661.8" y2="402" />
 </g>
-<text class="text-2" x="544" y="426" font-size="12">急ぎ 0h ・ 通常 6h</text>
+<text class="text-2" x="544" y="426" font-size="12">急ぎ 0h ・ 通常 6.5h</text>
 <text class="text-2" x="544" y="446" font-size="12">MTG等 3.5h</text>
 </g>
 <g><title>1/8(金) 空き 0% / 急ぎ 0h / 通常 0h / MTG等 12h</title>
@@ -269,101 +268,101 @@
 <text class="text-2" x="714" y="426" font-size="12">急ぎ 0h ・ 通常 0h</text>
 <text class="text-2" x="714" y="446" font-size="12">MTG等 12h</text>
 </g>
-<g><title>1/9(土) 空き 22% / 急ぎ 0h / 通常 9.5h / MTG等 0h</title>
+<g><title>1/9(土) 空き 18% / 急ぎ 0h / 通常 10h / MTG等 0h</title>
 <rect class="cell" stroke-width="1" x="874.5" y="354.5" width="159" height="109" rx="8" />
 <text class="text-1" x="884" y="376" font-size="13">1/9 (土)</text>
-<text class="text-1" x="1024" y="376" text-anchor="end" font-size="13" font-weight="700">空き 22%</text>
+<text class="text-1" x="1024" y="376" text-anchor="end" font-size="13" font-weight="700">空き 18%</text>
 <clipPath id="c16"><rect x="884.0" y="388" width="140" height="14" rx="4" /></clipPath>
 <g clip-path="url(#c16)">
 <rect class="free" x="884.0" y="388" width="140" height="14" />
-<rect class="flex" x="884.0" y="388" width="108.5" height="14" />
-<line class="gap" stroke-width="2" x1="992.5" y1="388" x2="992.5" y2="402" />
+<rect class="flex" x="884.0" y="388" width="114.3" height="14" />
+<line class="gap" stroke-width="2" x1="998.3" y1="388" x2="998.3" y2="402" />
 </g>
-<text class="text-2" x="884" y="426" font-size="12">急ぎ 0h ・ 通常 9.5h</text>
+<text class="text-2" x="884" y="426" font-size="12">急ぎ 0h ・ 通常 10h</text>
 <text class="text-2" x="884" y="446" font-size="12">MTG等 0h</text>
 </g>
-<g><title>1/10(日) 空き 24% / 急ぎ 0h / 通常 9h / MTG等 0h</title>
+<g><title>1/10(日) 空き 20% / 急ぎ 0h / 通常 9.5h / MTG等 0h</title>
 <rect class="cell" stroke-width="1" x="1044.5" y="354.5" width="159" height="109" rx="8" />
 <text class="text-1" x="1054" y="376" font-size="13">1/10 (日)</text>
-<text class="text-1" x="1194" y="376" text-anchor="end" font-size="13" font-weight="700">空き 24%</text>
+<text class="text-1" x="1194" y="376" text-anchor="end" font-size="13" font-weight="700">空き 20%</text>
 <clipPath id="c17"><rect x="1054.0" y="388" width="140" height="14" rx="4" /></clipPath>
 <g clip-path="url(#c17)">
 <rect class="free" x="1054.0" y="388" width="140" height="14" />
-<rect class="flex" x="1054.0" y="388" width="106.8" height="14" />
-<line class="gap" stroke-width="2" x1="1160.8" y1="388" x2="1160.8" y2="402" />
+<rect class="flex" x="1054.0" y="388" width="112.6" height="14" />
+<line class="gap" stroke-width="2" x1="1166.6" y1="388" x2="1166.6" y2="402" />
 </g>
-<text class="text-2" x="1054" y="426" font-size="12">急ぎ 0h ・ 通常 9h</text>
+<text class="text-2" x="1054" y="426" font-size="12">急ぎ 0h ・ 通常 9.5h</text>
 <text class="text-2" x="1054" y="446" font-size="12">MTG等 0h</text>
 </g>
-<g><title>1/11(月) 空き 25% / 急ぎ 0h / 通常 9h / MTG等 0h</title>
+<g><title>1/11(月) 空き 21% / 急ぎ 0h / 通常 9.5h / MTG等 0h</title>
 <rect class="cell" stroke-width="1" x="24.5" y="474.5" width="159" height="109" rx="8" />
 <text class="text-1" x="34" y="496" font-size="13">1/11 (月)</text>
-<text class="text-1" x="174" y="496" text-anchor="end" font-size="13" font-weight="700">空き 25%</text>
+<text class="text-1" x="174" y="496" text-anchor="end" font-size="13" font-weight="700">空き 21%</text>
 <clipPath id="c18"><rect x="34.0" y="508" width="140" height="14" rx="4" /></clipPath>
 <g clip-path="url(#c18)">
 <rect class="free" x="34.0" y="508" width="140" height="14" />
-<rect class="flex" x="34.0" y="508" width="105.0" height="14" />
-<line class="gap" stroke-width="2" x1="139.0" y1="508" x2="139.0" y2="522" />
+<rect class="flex" x="34.0" y="508" width="110.8" height="14" />
+<line class="gap" stroke-width="2" x1="144.8" y1="508" x2="144.8" y2="522" />
 </g>
-<text class="text-2" x="34" y="546" font-size="12">急ぎ 0h ・ 通常 9h</text>
+<text class="text-2" x="34" y="546" font-size="12">急ぎ 0h ・ 通常 9.5h</text>
 <text class="text-2" x="34" y="566" font-size="12">MTG等 0h</text>
 </g>
-<g><title>1/12(火) 空き 26% / 急ぎ 0h / 通常 3h / MTG等 6h</title>
+<g><title>1/12(火) 空き 22% / 急ぎ 0h / 通常 3.5h / MTG等 6h</title>
 <rect class="cell" stroke-width="1" x="194.5" y="474.5" width="159" height="109" rx="8" />
 <text class="text-1" x="204" y="496" font-size="13">1/12 (火)</text>
-<text class="text-1" x="344" y="496" text-anchor="end" font-size="13" font-weight="700">空き 26%</text>
+<text class="text-1" x="344" y="496" text-anchor="end" font-size="13" font-weight="700">空き 22%</text>
 <clipPath id="c19"><rect x="204.0" y="508" width="140" height="14" rx="4" /></clipPath>
 <g clip-path="url(#c19)">
 <rect class="free" x="204.0" y="508" width="140" height="14" />
 <rect class="meetings" x="204.0" y="508" width="67.1" height="14" />
 <line class="gap" stroke-width="2" x1="271.1" y1="508" x2="271.1" y2="522" />
-<rect class="flex" x="271.1" y="508" width="36.2" height="14" />
-<line class="gap" stroke-width="2" x1="307.2" y1="508" x2="307.2" y2="522" />
+<rect class="flex" x="271.1" y="508" width="42.0" height="14" />
+<line class="gap" stroke-width="2" x1="313.1" y1="508" x2="313.1" y2="522" />
 </g>
-<text class="text-2" x="204" y="546" font-size="12">急ぎ 0h ・ 通常 3h</text>
+<text class="text-2" x="204" y="546" font-size="12">急ぎ 0h ・ 通常 3.5h</text>
 <text class="text-2" x="204" y="566" font-size="12">MTG等 6h</text>
 </g>
-<g><title>1/13(水) 空き 28% / 急ぎ 0h / 通常 1.5h / MTG等 7h</title>
+<g><title>1/13(水) 空き 23% / 急ぎ 0h / 通常 2h / MTG等 7h</title>
 <rect class="cell" stroke-width="1" x="364.5" y="474.5" width="159" height="109" rx="8" />
 <text class="text-1" x="374" y="496" font-size="13">1/13 (水)</text>
-<text class="text-1" x="514" y="496" text-anchor="end" font-size="13" font-weight="700">空き 28%</text>
+<text class="text-1" x="514" y="496" text-anchor="end" font-size="13" font-weight="700">空き 23%</text>
 <clipPath id="c20"><rect x="374.0" y="508" width="140" height="14" rx="4" /></clipPath>
 <g clip-path="url(#c20)">
 <rect class="free" x="374.0" y="508" width="140" height="14" />
 <rect class="meetings" x="374.0" y="508" width="81.7" height="14" />
 <line class="gap" stroke-width="2" x1="455.7" y1="508" x2="455.7" y2="522" />
-<rect class="flex" x="455.7" y="508" width="19.8" height="14" />
-<line class="gap" stroke-width="2" x1="475.5" y1="508" x2="475.5" y2="522" />
+<rect class="flex" x="455.7" y="508" width="25.7" height="14" />
+<line class="gap" stroke-width="2" x1="481.3" y1="508" x2="481.3" y2="522" />
 </g>
-<text class="text-2" x="374" y="546" font-size="12">急ぎ 0h ・ 通常 1.5h</text>
+<text class="text-2" x="374" y="546" font-size="12">急ぎ 0h ・ 通常 2h</text>
 <text class="text-2" x="374" y="566" font-size="12">MTG等 7h</text>
 </g>
-<g><title>1/14(木) 空き 29% / 急ぎ 0h / 通常 8.5h / MTG等 0h</title>
+<g><title>1/14(木) 空き 25% / 急ぎ 0h / 通常 9h / MTG等 0h</title>
 <rect class="cell" stroke-width="1" x="534.5" y="474.5" width="159" height="109" rx="8" />
 <text class="text-1" x="544" y="496" font-size="13">1/14 (木)</text>
-<text class="text-1" x="684" y="496" text-anchor="end" font-size="13" font-weight="700">空き 29%</text>
+<text class="text-1" x="684" y="496" text-anchor="end" font-size="13" font-weight="700">空き 25%</text>
 <clipPath id="c21"><rect x="544.0" y="508" width="140" height="14" rx="4" /></clipPath>
 <g clip-path="url(#c21)">
 <rect class="free" x="544.0" y="508" width="140" height="14" />
-<rect class="flex" x="544.0" y="508" width="99.8" height="14" />
-<line class="gap" stroke-width="2" x1="643.8" y1="508" x2="643.8" y2="522" />
+<rect class="flex" x="544.0" y="508" width="105.6" height="14" />
+<line class="gap" stroke-width="2" x1="649.6" y1="508" x2="649.6" y2="522" />
 </g>
-<text class="text-2" x="544" y="546" font-size="12">急ぎ 0h ・ 通常 8.5h</text>
+<text class="text-2" x="544" y="546" font-size="12">急ぎ 0h ・ 通常 9h</text>
 <text class="text-2" x="544" y="566" font-size="12">MTG等 0h</text>
 </g>
-<g><title>1/15(金) 空き 30% / 急ぎ 0h / 通常 2h / MTG等 6.5h</title>
+<g><title>1/15(金) 空き 26% / 急ぎ 0h / 通常 2.5h / MTG等 6.5h</title>
 <rect class="cell" stroke-width="1" x="704.5" y="474.5" width="159" height="109" rx="8" />
 <text class="text-1" x="714" y="496" font-size="13">1/15 (金)</text>
-<text class="text-1" x="854" y="496" text-anchor="end" font-size="13" font-weight="700">空き 30%</text>
+<text class="text-1" x="854" y="496" text-anchor="end" font-size="13" font-weight="700">空き 26%</text>
 <clipPath id="c22"><rect x="714.0" y="508" width="140" height="14" rx="4" /></clipPath>
 <g clip-path="url(#c22)">
 <rect class="free" x="714.0" y="508" width="140" height="14" />
 <rect class="meetings" x="714.0" y="508" width="75.8" height="14" />
 <line class="gap" stroke-width="2" x1="789.8" y1="508" x2="789.8" y2="522" />
-<rect class="flex" x="789.8" y="508" width="22.2" height="14" />
-<line class="gap" stroke-width="2" x1="812.0" y1="508" x2="812.0" y2="522" />
+<rect class="flex" x="789.8" y="508" width="28.0" height="14" />
+<line class="gap" stroke-width="2" x1="817.8" y1="508" x2="817.8" y2="522" />
 </g>
-<text class="text-2" x="714" y="546" font-size="12">急ぎ 0h ・ 通常 2h</text>
+<text class="text-2" x="714" y="546" font-size="12">急ぎ 0h ・ 通常 2.5h</text>
 <text class="text-2" x="714" y="566" font-size="12">MTG等 6.5h</text>
 </g>
 <g><title>1/16(土) 空き 0% / 急ぎ 0h / 通常 0h / MTG等 12h</title>
@@ -390,77 +389,77 @@
 <text class="text-2" x="1054" y="546" font-size="12">急ぎ 0h ・ 通常 0h</text>
 <text class="text-2" x="1054" y="566" font-size="12">MTG等 12h</text>
 </g>
-<g><title>1/18(月) 空き 34% / 急ぎ 0h / 通常 5h / MTG等 3h</title>
+<g><title>1/18(月) 空き 30% / 急ぎ 0h / 通常 5.5h / MTG等 3h</title>
 <rect class="cell" stroke-width="1" x="24.5" y="594.5" width="159" height="109" rx="8" />
 <text class="text-1" x="34" y="616" font-size="13">1/18 (月)</text>
-<text class="text-1" x="174" y="616" text-anchor="end" font-size="13" font-weight="700">空き 34%</text>
+<text class="text-1" x="174" y="616" text-anchor="end" font-size="13" font-weight="700">空き 30%</text>
 <clipPath id="c25"><rect x="34.0" y="628" width="140" height="14" rx="4" /></clipPath>
 <g clip-path="url(#c25)">
 <rect class="free" x="34.0" y="628" width="140" height="14" />
 <rect class="meetings" x="34.0" y="628" width="35.0" height="14" />
 <line class="gap" stroke-width="2" x1="69.0" y1="628" x2="69.0" y2="642" />
-<rect class="flex" x="69.0" y="628" width="57.8" height="14" />
-<line class="gap" stroke-width="2" x1="126.8" y1="628" x2="126.8" y2="642" />
+<rect class="flex" x="69.0" y="628" width="63.6" height="14" />
+<line class="gap" stroke-width="2" x1="132.6" y1="628" x2="132.6" y2="642" />
 </g>
-<text class="text-2" x="34" y="666" font-size="12">急ぎ 0h ・ 通常 5h</text>
+<text class="text-2" x="34" y="666" font-size="12">急ぎ 0h ・ 通常 5.5h</text>
 <text class="text-2" x="34" y="686" font-size="12">MTG等 3h</text>
 </g>
-<g><title>1/19(火) 空き 35% / 急ぎ 0h / 通常 5h / MTG等 3h</title>
+<g><title>1/19(火) 空き 31% / 急ぎ 0h / 通常 5.5h / MTG等 3h</title>
 <rect class="cell" stroke-width="1" x="194.5" y="594.5" width="159" height="109" rx="8" />
 <text class="text-1" x="204" y="616" font-size="13">1/19 (火)</text>
-<text class="text-1" x="344" y="616" text-anchor="end" font-size="13" font-weight="700">空き 35%</text>
+<text class="text-1" x="344" y="616" text-anchor="end" font-size="13" font-weight="700">空き 31%</text>
 <clipPath id="c26"><rect x="204.0" y="628" width="140" height="14" rx="4" /></clipPath>
 <g clip-path="url(#c26)">
 <rect class="free" x="204.0" y="628" width="140" height="14" />
 <rect class="meetings" x="204.0" y="628" width="35.0" height="14" />
 <line class="gap" stroke-width="2" x1="239.0" y1="628" x2="239.0" y2="642" />
-<rect class="flex" x="239.0" y="628" width="56.0" height="14" />
-<line class="gap" stroke-width="2" x1="295.0" y1="628" x2="295.0" y2="642" />
+<rect class="flex" x="239.0" y="628" width="61.8" height="14" />
+<line class="gap" stroke-width="2" x1="300.8" y1="628" x2="300.8" y2="642" />
 </g>
-<text class="text-2" x="204" y="666" font-size="12">急ぎ 0h ・ 通常 5h</text>
+<text class="text-2" x="204" y="666" font-size="12">急ぎ 0h ・ 通常 5.5h</text>
 <text class="text-2" x="204" y="686" font-size="12">MTG等 3h</text>
 </g>
-<g><title>1/20(水) 空き 36% / 急ぎ 0h / 通常 2.5h / MTG等 5h</title>
+<g><title>1/20(水) 空き 32% / 急ぎ 0h / 通常 3h / MTG等 5h</title>
 <rect class="cell" stroke-width="1" x="364.5" y="594.5" width="159" height="109" rx="8" />
 <text class="text-1" x="374" y="616" font-size="13">1/20 (水)</text>
-<text class="text-1" x="514" y="616" text-anchor="end" font-size="13" font-weight="700">空き 36%</text>
+<text class="text-1" x="514" y="616" text-anchor="end" font-size="13" font-weight="700">空き 32%</text>
 <clipPath id="c27"><rect x="374.0" y="628" width="140" height="14" rx="4" /></clipPath>
 <g clip-path="url(#c27)">
 <rect class="free" x="374.0" y="628" width="140" height="14" />
 <rect class="meetings" x="374.0" y="628" width="58.3" height="14" />
 <line class="gap" stroke-width="2" x1="432.3" y1="628" x2="432.3" y2="642" />
-<rect class="flex" x="432.3" y="628" width="30.9" height="14" />
-<line class="gap" stroke-width="2" x1="463.2" y1="628" x2="463.2" y2="642" />
+<rect class="flex" x="432.3" y="628" width="36.7" height="14" />
+<line class="gap" stroke-width="2" x1="469.1" y1="628" x2="469.1" y2="642" />
 </g>
-<text class="text-2" x="374" y="666" font-size="12">急ぎ 0h ・ 通常 2.5h</text>
+<text class="text-2" x="374" y="666" font-size="12">急ぎ 0h ・ 通常 3h</text>
 <text class="text-2" x="374" y="686" font-size="12">MTG等 5h</text>
 </g>
-<g><title>1/21(木) 空き 38% / 急ぎ 0h / 通常 7.5h / MTG等 0h</title>
+<g><title>1/21(木) 空き 33% / 急ぎ 0h / 通常 8h / MTG等 0h</title>
 <rect class="cell" stroke-width="1" x="534.5" y="594.5" width="159" height="109" rx="8" />
 <text class="text-1" x="544" y="616" font-size="13">1/21 (木)</text>
-<text class="text-1" x="684" y="616" text-anchor="end" font-size="13" font-weight="700">空き 38%</text>
+<text class="text-1" x="684" y="616" text-anchor="end" font-size="13" font-weight="700">空き 33%</text>
 <clipPath id="c28"><rect x="544.0" y="628" width="140" height="14" rx="4" /></clipPath>
 <g clip-path="url(#c28)">
 <rect class="free" x="544.0" y="628" width="140" height="14" />
-<rect class="flex" x="544.0" y="628" width="87.5" height="14" />
-<line class="gap" stroke-width="2" x1="631.5" y1="628" x2="631.5" y2="642" />
+<rect class="flex" x="544.0" y="628" width="93.3" height="14" />
+<line class="gap" stroke-width="2" x1="637.3" y1="628" x2="637.3" y2="642" />
 </g>
-<text class="text-2" x="544" y="666" font-size="12">急ぎ 0h ・ 通常 7.5h</text>
+<text class="text-2" x="544" y="666" font-size="12">急ぎ 0h ・ 通常 8h</text>
 <text class="text-2" x="544" y="686" font-size="12">MTG等 0h</text>
 </g>
-<g><title>1/22(金) 空き 48% / 急ぎ 0h / 通常 3.5h / MTG等 2.5h</title>
+<g><title>1/22(金) 空き 35% / 急ぎ 0h / 通常 5.5h / MTG等 2.5h</title>
 <rect class="cell" stroke-width="1" x="704.5" y="594.5" width="159" height="109" rx="8" />
 <text class="text-1" x="714" y="616" font-size="13">1/22 (金)</text>
-<text class="text-1" x="854" y="616" text-anchor="end" font-size="13" font-weight="700">空き 48%</text>
+<text class="text-1" x="854" y="616" text-anchor="end" font-size="13" font-weight="700">空き 35%</text>
 <clipPath id="c29"><rect x="714.0" y="628" width="140" height="14" rx="4" /></clipPath>
 <g clip-path="url(#c29)">
 <rect class="free" x="714.0" y="628" width="140" height="14" />
 <rect class="meetings" x="714.0" y="628" width="29.2" height="14" />
 <line class="gap" stroke-width="2" x1="743.2" y1="628" x2="743.2" y2="642" />
-<rect class="flex" x="743.2" y="628" width="43.2" height="14" />
-<line class="gap" stroke-width="2" x1="786.3" y1="628" x2="786.3" y2="642" />
+<rect class="flex" x="743.2" y="628" width="62.4" height="14" />
+<line class="gap" stroke-width="2" x1="805.6" y1="628" x2="805.6" y2="642" />
 </g>
-<text class="text-2" x="714" y="666" font-size="12">急ぎ 0h ・ 通常 3.5h</text>
+<text class="text-2" x="714" y="666" font-size="12">急ぎ 0h ・ 通常 5.5h</text>
 <text class="text-2" x="714" y="686" font-size="12">MTG等 2.5h</text>
 </g>
 </svg>
